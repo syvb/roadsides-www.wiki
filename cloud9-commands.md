@@ -7,4 +7,4 @@ Terminal 2:
 http-server
 ```
 URL: 
-`https://roadsides-mvb-smittyvb.c9users.io/#/main`
+https://roadsides-mvb-smittyvb.c9users.io

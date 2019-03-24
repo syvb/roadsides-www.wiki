@@ -11,5 +11,5 @@
 1. Add to Google Maps - http://google.com/mymaps
 1. Tweet/Facebook/Blog - https://drive.google.com/drive/folders/0B8mRY93EDYWoeFpkNmpINFJEN3M
 1. Temporary: Add a placeholder dummy roadside -- needs a name, production ready
-1. Render: https://roadsideattractions.ca/internal/renderSuccess
+1. Render: https://roadsideattractions.ca/internal/render
 1. After fully rendered, purge everything: https://dash.cloudflare.com/c84e7707c8cc68f8afb9bbe7dff97bf4/roadsideattractions.ca/caching

@@ -14,7 +14,7 @@
 1. After fully rendered, purge everything: https://dash.cloudflare.com/c84e7707c8cc68f8afb9bbe7dff97bf4/roadsideattractions.ca/caching
 1. Add it to the map
     1. Go to [this link](https://east-wholesaler.glitch.me/) (open in new tab) to download a map KML
-    1. Go to [the map](https://www.google.com/maps/d/edit?mid=1R8JmMHalviJQ7HzflEiZxZOtju7pPvcB) (currently the beta map)
+    1. Go to [the map](https://www.google.com/maps/d/u/0/edit?mid=1n9BYTMRAXcuawwWFeLr7Tqav2qc&ll=61.54226979556559%2C-96.784517&z=3) (currently the beta map)
     1. Click the three dots beside "All Roadsides", then click "Delete this layer"
     1. Click "Import"
     1. Drag in the ``map.kml`` file you download, then wait for it to load

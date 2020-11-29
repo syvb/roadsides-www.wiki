@@ -10,7 +10,7 @@
 1. Add to spreadsheet - https://docs.google.com/spreadsheets/d/1PVn85xw6xt7YQgUYJrMJ_UgTC_XHyvxujfzwc6ff7BM/edit
 
 1. Temporary: Add a placeholder dummy roadside -- needs a name, production ready
-1. Render: https://roadsideattractions.ca/internal/render
+1. Render: http://174.138.112.84:4724/
 1. After fully rendered, purge everything: https://dash.cloudflare.com/c84e7707c8cc68f8afb9bbe7dff97bf4/roadsideattractions.ca/caching
 1. Add it to the map
     1. Go to [this link](https://east-wholesaler.glitch.me/) (open in new tab) to download a map KML

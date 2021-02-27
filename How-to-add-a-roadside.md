@@ -8,8 +8,7 @@
    - third pic: lcra####b.jpg
 1. Add photo to roadside-images (no need to add to roadsides-prerendered and roadsides repositories). Commit and sync with github. 
 1. Add to spreadsheet - https://docs.google.com/spreadsheets/d/1PVn85xw6xt7YQgUYJrMJ_UgTC_XHyvxujfzwc6ff7BM/edit
-
-1. Temporary: Add a placeholder dummy roadside -- needs a name, production ready
+    - note: keep URL cell completely blank (going forward)
 1. Render: http://174.138.112.84:4724/
 1. After fully rendered, purge everything: https://dash.cloudflare.com/c84e7707c8cc68f8afb9bbe7dff97bf4/roadsideattractions.ca/caching
 1. Add it to the map

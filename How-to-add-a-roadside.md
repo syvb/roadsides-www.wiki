@@ -3,7 +3,7 @@
     * (Microsoft) Paint: rotate and reduce to less than 2MB
     * PhotoME: image orientation - 0% top/left
 1. Photo protocol:
-   - first pic: URL, with .jpg instead of .html
+   - first pic: lcra####.jpg - #### is row in spreadsheet
    - second pic: lcra####a.jpg
    - third pic: lcra####b.jpg
 1. Add photo to roadside-images (no need to add to roadsides-prerendered and roadsides repositories). Commit and sync with github. 

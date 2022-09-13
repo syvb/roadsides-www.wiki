@@ -16,5 +16,5 @@
     1. Go to [the map](https://www.google.com/maps/d/u/0/edit?mid=1n9BYTMRAXcuawwWFeLr7Tqav2qc&ll=61.54226979556559%2C-96.784517&z=3)
     1. Click the three dots beside "All Roadsides", then click "Delete this layer"
     1. Click "Import"
-    1. Drag in the ``map.kml`` file you download, then wait for it to load
+    1. Upload the ``map.kml`` file you downloaded, then wait for it to load
     1. Press "OK"

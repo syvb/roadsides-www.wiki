@@ -2,6 +2,7 @@
     * Windows Explorer: remove metadata
     * (Microsoft) Paint: rotate and reduce to less than 2MB
     * PhotoME: image orientation - 0% top/left
+    * https://www.adobe.com/express/feature/image/resize
 1. Photo protocol:
    - first pic: lcra####.jpg - #### is row in spreadsheet
    - second pic: lcra####a.jpg

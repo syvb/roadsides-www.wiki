@@ -1,13 +1,13 @@
 1. Download photo
     * Windows Explorer: remove metadata
-    * (Microsoft) Paint: rotate and reduce to less than 2MB
+    * (Microsoft) Paint: rotate and reduce to less than 2MB - or see below
     * PhotoME: image orientation - 0% top/left
     * https://www.adobe.com/express/feature/image/resize [sign in with Google]
 1. Photo protocol:
    - first pic: lcra####.jpg - #### is row in spreadsheet
    - second pic: lcra####a.jpg
    - third pic: lcra####b.jpg
-1. Add photo to roadside-images (no need to add to roadsides-prerendered and roadsides repositories). Commit and push/sync with github. 
+1. Add photo to lcra or roadside-images (no need to add to roadsides-prerendered and roadsides repositories). Commit and push/sync with github. 
 1. Add to spreadsheet - https://docs.google.com/spreadsheets/d/1PVn85xw6xt7YQgUYJrMJ_UgTC_XHyvxujfzwc6ff7BM/edit
     - note: keep URL cell completely blank (going forward)
 1. Render: http://174.138.112.84:4724/

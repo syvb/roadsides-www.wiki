@@ -3,6 +3,8 @@
     * (Microsoft) Paint: rotate and reduce to less than 2MB - or see below
     * PhotoME: image orientation - 0% top/left
     * https://www.adobe.com/express/feature/image/resize [sign in with Google]
+    * current best re-sizer:Photos (microsoft? also: can't rotate?)
+
 1. Photo protocol:
    - first pic: lcra####.jpg - #### is row in spreadsheet
    - second pic: lcra####a.jpg
